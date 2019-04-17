@@ -2,8 +2,7 @@ This is a step by step guide to reproduce the results in "Open science and commu
 
 From the raw input data, you will be able to:
 
-1. Follow our data cleaning and transformation steps and arrive at our final data set for analysis.
-1. Conduct network analysis and generate network visualizations that is identical to Figure 1.
+1. Follow our data cleaning and transformation steps and generate network visualizations that is identical to Figure 1.
 2. Conduct gender analysis based on author names and reproduce Figure 2 and 3.
 3. Follow our text analyses of the abstracts and reproduce Figure 4.
 
