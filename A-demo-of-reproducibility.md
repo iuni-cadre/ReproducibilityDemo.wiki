@@ -7,6 +7,6 @@ From the raw input data, you will be able to:
 2. Conduct gender analysis based on author names and reproduce Figure 2 and 3.
 3. Follow our text analyses of the abstracts and reproduce Figure 4.
 
-The overall work flow can be captured by the following DAG:
+You can find more detailed instructions in each link. The overall work flow can be captured by the following DAG:
 
-To proceed, please click the Binder link. All you need is a browser. The system will take care of all the software dependencies. 
+To interact with the code, click the Binder link. All you need is a browser to access the notebook environment. The system will take care of all the software dependencies. 
