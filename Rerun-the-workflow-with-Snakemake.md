@@ -6,4 +6,5 @@ snakemake
 snakemake --forceall --dag | dot -Tpng > workflow.png
 ```
 You should be able to reproduce the following DAG
+
 ![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/workflow.png)
