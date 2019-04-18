@@ -4,3 +4,8 @@ The first 5 cells of the notebook will not run because it requires Azure Blob cr
 
 Running cells 6-11 will produce output files "Open.csv" and "Reproduce.csv".
 
+How open the "dataTransformation.ipynb" notebook, which will use these two files are inputs. Running the first 2 cells will produce a hist
+
+![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/visualize/reproducibility.pdf)
+![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/visualize/openScience.pdf)
+
