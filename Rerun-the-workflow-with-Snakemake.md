@@ -5,6 +5,6 @@ cd code-data
 snakemake
 snakemake --forceall --dag | dot -Tpng > workflow.png
 ```
-You should be able to reproduce the following DAG
+You can delete output files like "OpenSci3.csv" and reproduce them, including the following DAG "workflow.png".
 
 ![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/workflow.png)
