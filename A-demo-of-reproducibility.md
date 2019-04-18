@@ -8,4 +8,6 @@ From the raw input data, you will be able to:
 
 You can find more detailed instructions in each link. The overall work flow can be captured by the following DAG:
 
+![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/workflow.png)
+
 To interact with the code, click the Binder link. All you need is a browser to access the notebook environment. The system will take care of all the software dependencies. 
