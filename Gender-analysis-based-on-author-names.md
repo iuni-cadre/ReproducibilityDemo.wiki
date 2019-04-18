@@ -1,0 +1,1 @@
+Once you are inside the Jupyter lab environment. Navigate to the code-data folder and open the "genderDetect.ipynb" notebook.
