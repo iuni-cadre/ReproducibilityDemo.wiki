@@ -1,7 +1,9 @@
 This is a step by step guide to reproduce the results in "Open science and communal culture promote women's participation, diversity and discovery". 
 
 The overall work flow can be captured by the following DAG:
+
 ![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/workflow.png)
+
 In this demo, you will be able to:
 
 1. (dataTransformation+visualize) Follow our data cleaning and transformation steps and generate network visualizations that is identical to Figure 1.
