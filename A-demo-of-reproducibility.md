@@ -1,6 +1,6 @@
 This is a step by step guide to reproduce the results in "Open science and communal culture promote women's participation, diversity and discovery". 
 
-The overall work flow can be reproduced in [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/iuni-cadre/ReproducibilityDemo.git/8ff32848f3db606d05ac55233afa73ce8c914de6), and captured by the following DAG:
+The overall work flow can be captured by the following DAG:
 
 ![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/workflow.png)
 
