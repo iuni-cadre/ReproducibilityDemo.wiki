@@ -1,3 +1,16 @@
+1. dataIngestion.py
+* Input files: "Open-old.csv", "Reproduce-old.csv"
+* Output files: "Open.csv", "Reproduce.csv"
+
+2. dataTransformation.R
+* Input files: "Open.csv", "Reproduce.csv"
+* Output files: "openRaw.graphml", "reproduceRaw.graphml", "duplicated_remove.csv", "newdataCombined.csv"
+
+3. visualize.py
+* Input files: "openRaw.graphml", "reproduceRaw.graphml"
+* Output files: "visualize/openScience.pdf", "visualize/reproducibility.pdf"
+***
+
 Once you are inside the Binder environment, start a new Jupyter lab session. Navigate to the code-data folder and open the "dataIngestion.ipynb" notebook.
 
 The first 5 cells of the notebook will not run because it requires Azure Blob credentials. But we already have the files downloaded as "Open-old.csv" and "Reproduce-old.csv".
@@ -13,17 +26,3 @@ Finally, after some network analysis, we merge the data sets into "newdataCombin
 ![Open Science](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/visualize/openScience.png)
 
 ![Reproducibility](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/visualize/reproducibility.png)
-
-
-1. dataIngestion.py
-* Input files: "Open-old.csv", "Reproduce-old.csv"
-* Output files: "Open.csv", "Reproduce.csv"
-
-2. dataTransformation.R
-* Input files: "Open.csv", "Reproduce.csv"
-* Output files: "openRaw.graphml", "reproduceRaw.graphml", "duplicated_remove.csv", "newdataCombined.csv"
-
-3. visualize.py
-* Input files: "openRaw.graphml", "reproduceRaw.graphml"
-* Output files: "visualize/openScience.pdf", "visualize/reproducibility.pdf"
-
