@@ -8,7 +8,9 @@ Now open the "dataTransformation.ipynb" notebook, which will use these two files
 
 Based on the findings, the next 4 cells clean the data according to "DocType" and "Year", as well as duplicated article titles. The cleaned data is then used to construct networks as "openRaw.graphml" and "reproduceRaw.graphml". These graphml files are in turn fed into the "visualize.py" which calls a Gephi package to produce visualizations "openScience.pdf" and "reproducibility.pdf".
 
-[openScience.pdf](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/visualize/openScience.pdf).
+![Open Science](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/visualize/openScience.png)
+
+![Reproducibility](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/visualize/reproducibility.png)
 
 
 
