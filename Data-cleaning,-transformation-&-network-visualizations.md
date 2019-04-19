@@ -15,8 +15,15 @@ Finally, after some network analysis, we merge the data sets into "newdataCombin
 ![Reproducibility](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/visualize/reproducibility.png)
 
 
+1. dataIngestion.py
+* Input files: "Open-old.csv", "Reproduce-old.csv"
+* Output files: "Open.csv", "Reproduce.csv"
 
+2. dataTransformation.R
+* Input files: "Open.csv", "Reproduce.csv"
+* Output files: "openRaw.graphml", "reproduceRaw.graphml", "duplicated_remove.csv", "newdataCombined.csv"
 
-
-
+3. visualize.py
+* Input files: "openRaw.graphml", "reproduceRaw.graphml"
+* Output files: "visualize/openScience.pdf", "visualize/reproducibility.pdf"
 
