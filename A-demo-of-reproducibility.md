@@ -1,6 +1,6 @@
 This is a step by step guide to reproduce the results in "Open science and communal culture promote women's participation, diversity and discovery". 
 
-The overall work flow can be captured by the following DAG:
+The overall work flow can be reproduced in [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/iuni-cadre/ReproducibilityDemo.git/8ff32848f3db606d05ac55233afa73ce8c914de6), and captured by the following DAG:
 
 ![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/workflow.png)
 
@@ -11,4 +11,4 @@ In this demo, you will be able to:
 3. [Conduct gender analysis based on author names](https://github.com/iuni-cadre/ReproducibilityDemo/wiki/Gender-analysis-based-on-author-names) and reproduce Figure 2 and 3 (genderDetect+ to be updated).
 4. Follow our text analyses of the abstracts and reproduce Figure 4 (to be updated).
 
-To interact with the code, click the Binder link. All you need is a browser to access the notebook environment. The system will take care of all the software dependencies. 
+To interact with the code, click the Binder link [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/iuni-cadre/ReproducibilityDemo.git/8ff32848f3db606d05ac55233afa73ce8c914de6). All you need is a browser to access the notebook environment. The system will take care of all the software dependencies. 
