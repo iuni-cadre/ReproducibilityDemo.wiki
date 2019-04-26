@@ -3,7 +3,7 @@
 
 ***
 
-Once you are inside the Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/iuni-cadre/ReproducibilityDemo.git/e6112131c952a118f8a123f21f8b239f69d31ec6) environment, start a new terminal. Then run the following commands:
+Once you are inside the Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/iuni-cadre/ReproducibilityDemo.git/6eb89260dce84852623bc456311f409907235feb?filepath=%2Fcode-data%2FdataTransformation.ipynb) environment, start a new terminal. Then run the following commands:
 
 ```
 cd code-data
