@@ -7,7 +7,7 @@ Once you are inside the Binder [![Binder](https://mybinder.org/badge_logo.svg)](
 
 ```
 cd code-data
-snakemake
+snakemake -F
 snakemake --forceall --dag | dot -Tpng > workflow.png
 ```
 You can delete output files like "OpenSci3.csv" and reproduce them, including the following DAG "workflow.png".
