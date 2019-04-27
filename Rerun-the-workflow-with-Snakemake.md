@@ -1,5 +1,5 @@
 * Input files: "Open-old.csv", "Reproduce-old.csv"
-* Output files: "visualize/openScience.pdf", "visualize/reproducibility.pdf", "OpenSci3.csv", "Pie.csv"
+* Output files: "visualize/openScience.pdf", "visualize/reproducibility.pdf", "OpenSci3.csv", "SinglePie.pdf", "MultiPie.pdf"
 
 ***
 
