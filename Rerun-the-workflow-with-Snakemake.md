@@ -1,5 +1,5 @@
-* Input files: "Open-old.csv", "Reproduce-old.csv"
-* Output files: "visualize/openScience.pdf", "visualize/reproducibility.pdf", "OpenSci3.csv", "SinglePie.pdf", "MultiPie.pdf"
+* Input files: "Open-old.csv", "Reproduce-old.csv",  "input/OpenSci3Journal.csv", "input/Lancet Dictionaries.csv"
+* Output files: "figures/openScience.pdf", "figures/reproducibility.pdf", "output/OpenSci3.csv", "output/OpenSci3Discipline.csv", "figures/SinglePie.pdf", "figures/MultiPie.pdf", "figures/TimeHist.pdf", "figures/TeamSizeHist.pdf", "figures/TeamSizeHist_fem.pdf", "figures/TimeTrends_fem.pdf", "figures/PredictedProbs_multiauthor_spline2.pdf", "figures/PredictedProbs_multiauthor_spline2_FOS.pdf", "figures/ProSocialHist.pdf"
 
 ***
 
