@@ -11,4 +11,4 @@ In this demo, you will be able to:
 3. [Conduct gender analysis based on author names and disciplines](https://github.com/iuni-cadre/ReproducibilityDemo/wiki/Gender-analysis-based-on-author-names) and reproduce Figure 2 and 3 (genderDetect+journalDisciplineMatch+genderAnalysis).
 4. Follow our text analyses of the abstracts and reproduce Figure 4 (computeSentiment+textAnalysis).
 
-To interact with the code, click the Binder link [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/iuni-cadre/ReproducibilityDemo.git/840d9bf73dcd4f0020ad1e1ffd10ca1e510418e4?urlpath=lab). All you need is a browser to access the container environment. The system will take care of all the software dependencies. 
+To interact with the code, click the Binder link [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/iuni-cadre/ReproducibilityDemo.git/d4e0c4e738e054ea24a5ce21fab12dffe1acef70?urlpath=lab/tree/code-data/genderAnalysis.ipynb). All you need is a browser to access the container environment. The system will take care of all the software dependencies. 
