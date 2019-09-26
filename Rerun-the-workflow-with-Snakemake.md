@@ -1,4 +1,9 @@
-* Input files: "Open-old.csv", "Reproduce-old.csv",  "input/OpenSci3Journal.csv", "input/Lancet Dictionaries.csv"
+* Input files: 
+1. "input/Open-old.csv" : The raw output table for the papers with the "open science" fields of study tag from MAG. Generated directly using a U-sql query from a 02-03-2019 snapshot of MAG on Azure. 
+1. "input/Reproduce-old.csv": The raw output table for the papers with the "reproducibility" fields of study tag from MAG. Generated directly using a U-sql query from a 02-03-2019 snapshot of MAG on Azure. 
+1. "input/OpenSci3Journal.csv":
+1.  "input/Lancet Dictionaries.csv"
+
 * Output files: "figures/openScience.pdf", "figures/reproducibility.pdf", "output/OpenSci3.csv", "output/OpenSci3Discipline.csv", "figures/SinglePie.pdf", "figures/MultiPie.pdf", "figures/TimeHist.pdf", "figures/TeamSizeHist.pdf", "figures/TeamSizeHist_fem.pdf", "figures/TimeTrends_fem.pdf", "figures/PredictedProbs_multiauthor_spline2.pdf", "figures/PredictedProbs_multiauthor_spline2_FOS.pdf", "figures/ProSocialHist.pdf"
 
 ***
