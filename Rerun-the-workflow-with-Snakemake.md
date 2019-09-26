@@ -1,6 +1,5 @@
 * Input files: 
-1. "input/Open-old.csv" : The raw output tsv for the papers with the "open science" fields of study tag from MAG. Generated directly using a U-sql query from a 02-03-2019 snapshot of MAG on Azure. 
-1. "input/Reproduce-old.csv": The raw output tsv for the papers with the "reproducibility" fields of study tag from MAG. Generated directly using a U-sql query from a 02-03-2019 snapshot of MAG on Azure. 
+1. "input/Open-old.csv", "input/Reproduce-old.csv": The raw output tsv for the papers with the "open science" and "reproducibility" fields of study tag from MAG. Generated directly using a U-sql query from a 02-03-2019 snapshot of MAG on Azure. 
 1. "input/OpenSci3Journal.csv": The journal matched csv for all "open science" and "reproducibility" papers after data transformation and gender detection. Compared with the inter-mediate output "OpenSci3.csv", it has additional columns that maps papers to standardized Web of Science journal names as well as WoS ids.
 1.  "input/Lancet Dictionaries.csv": Custom dictionaries for sentiment analysis (Jorge please add explanations here).
 
