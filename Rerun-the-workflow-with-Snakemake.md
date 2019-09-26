@@ -4,10 +4,10 @@
 1.  "input/Lancet Dictionaries.csv": Custom dictionaries for sentiment analysis (Jorge please add explanations here).
 
 * Output files: 
-1. "figures/openScience.pdf", "figures/reproducibility.pdf": Network visualizations using Gephi. The networks are built after data transformation and cleaning. Used in Figure 1 of the paper.
+1. "figures/openScience.pdf", "figures/reproducibility.pdf": Network visualizations using Gephi. The networks are built after data transformation and cleaning (Figure 1). 
 1. "output/OpenSci3.csv", "output/OpenSci3Discipline.csv": Inter-mediate output data tables used in the paper for analysis. OpenSci3 is the result after data transformation and cleaning. OpenSci3Discipline includes additional columns that maps papers/journals to corresponding disciplines according to the UCSD map of science.
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039464
-1. "figures/SinglePie.pdf", "figures/MultiPie.pdf": Pie charts "Gender representation in high-status author positions" in Figure 2.
+1. "figures/SinglePie.pdf", "figures/MultiPie.pdf": Pie charts "Gender representation in high-status author positions" (Figure 2).
 1. "figures/TeamSizeHist_fem.pdf", "figures/PredictedProbs_multiauthor_spline2.pdf": Team size and women’s representation in high-status positions (Figure 3), Estimated regression effects of team size and year of publication on women’s representation in high-status positions (Figure 4).
 1. "figures/ProSocialHist.pdf": Distribution of communal and pro-social word density of abstracts in the Open Science and Reproducibility literatures (Figure 5).
 
