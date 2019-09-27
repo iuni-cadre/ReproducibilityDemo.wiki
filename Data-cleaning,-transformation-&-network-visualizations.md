@@ -1,5 +1,5 @@
 1. dataIngestion.py
-* Input files: "Open-old.csv", "Reproduce-old.csv"
+* Input files: "input/Open-old.csv", "input/Reproduce-old.csv"
 * Output files: "Open.csv", "Reproduce.csv"
 
 2. dataTransformation.R
