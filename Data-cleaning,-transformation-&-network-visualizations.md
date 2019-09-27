@@ -11,7 +11,7 @@
 * Output files: "visualize/openScience.pdf", "visualize/reproducibility.pdf"
 ***
 
-Once you are inside the Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/iuni-cadre/ReproducibilityDemo.git/d4e0c4e738e054ea24a5ce21fab12dffe1acef70?urlpath=lab/tree/code-data/genderAnalysis.ipynb) environment, start a new Jupyter lab session. Navigate to the code-data folder and open the "dataIngestion.ipynb" notebook.
+Once you are inside the Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/everyxs/openScience/d814754a597aa06a1a3d53b29c57a48a80ed7fea?urlpath=lab/tree/code-data/dataTransformation.ipynb) environment, start a new Jupyter lab session. Navigate to the code-data folder and open the "dataIngestion.ipynb" notebook.
 
 The first 5 cells of the notebook will not run because it requires Azure Blob credentials. But we already have the files downloaded as "Open-old.csv" and "Reproduce-old.csv".
 
