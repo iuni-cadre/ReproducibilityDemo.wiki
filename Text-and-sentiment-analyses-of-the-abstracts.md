@@ -12,5 +12,6 @@ Once you are inside the Jupyter Lab environment, navigate to the code-data folde
 
 The "textAnalysis.ipynb" notebook will first read from the extracted text/sentiment features ("abstracts_scored.csv") and filter based on language of the abstract. More in-depth semantic analysis are then conducted based on gender, team size and so on.
 
+Starting from cell 9, we read from the extracted text/sentiment features based on our custom "pro-social motives construct score". Based on the score, we compare how papers from "open science" and "reproducibility" differ in terms of their word usage in abstracts (Figure 5).   
 
 ![](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/figures/proSocial.png)
