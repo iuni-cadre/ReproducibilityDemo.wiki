@@ -8,7 +8,7 @@
 
 1. genderAnalysis.R
 * Input files: "output/OpenSci3Discipline.csv"
-* Output files: "figures/TimeHist.pdf"(not used in paper), "figures/TeamSizeHist.pdf"(not used in paper), "figures/TeamSizeHist_fem.pdf", "figures/TimeTrends_fem.pdf"(not used in paper), "figures/PredictedProbs_multiauthor_spline2.pdf", "figures/FoS_appearances.pdf"(not used in paper), "figures/spline_estimates.pdf"(not used in paper), "figures/PredictedProbs_multiauthor_spline2_FOS.pdf" (not used in paper)
+* Output files: "figures/TimeHist.pdf"(Figure S1), "figures/TeamSizeHist.pdf"(Figure S1), "figures/TeamSizeHist_fem.pdf", "figures/TimeTrends_fem.pdf"(not used in paper), "figures/PredictedProbs_multiauthor_spline2.pdf", "figures/FoS_appearances.pdf"(not used in paper), "figures/spline_estimates.pdf"(not used in paper), "figures/PredictedProbs_multiauthor_spline2_FOS.pdf" (not used in paper)
 ***
 
 Once you are inside the Jupyter Lab environment. Navigate to the code-data folder and open the "genderDetect.ipynb" notebook.
