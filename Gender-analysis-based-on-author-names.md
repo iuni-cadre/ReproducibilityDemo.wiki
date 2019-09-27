@@ -27,5 +27,7 @@ The "journalDisciplineMatch.ipynb" notebook will read from "output/OpenSci3.csv"
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039464
 
 The "genderAnalysis.ipynb" notebook reads from "output/OpenSci3Discipline.csv" and conduct in-depth statistical analysis based on gender labels. In particular, association between team size and high-status female authorship are analyzed and multiple histogram is generated, including Figure S1 which appeared in the supplemental information of the paper. This series of analyses concludes with Figure 3 "TeamSizeHist_fem.pdf".
+![Open Science](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/figures/TeamSizeHist_fem.png)
 
 We then studied women's participation over time in "Open Science" and "Reproducibility". Again, several figures are produced, including another panel of Figure S1 in the supplemental information of the paper. This series of analyses concludes with Figure 4 "PredictedProbs_multiauthor_spline2.pdf". To quantify the time trends, multiple statistical models are employed to verify our findings, including discipline specific analysis. Please refer to the METHODS section of the paper for more details.
+![Open Science](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/figures/PredictedProbs_multiauthor_spline2.png)
