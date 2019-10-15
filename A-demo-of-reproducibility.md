@@ -1,4 +1,4 @@
-This is a step by step guide to reproduce the results in "Open science and communal culture promote women's participation, diversity and discovery". 
+This is a step by step guide to reproduce the results in "Emerging Cultures and Gendered Spaces in the Movement to Improve Science". 
 
 The overall work flow can be captured by the following DAG:
 
