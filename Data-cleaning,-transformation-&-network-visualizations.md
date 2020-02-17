@@ -23,6 +23,6 @@ Based on the findings, the next 4 cells clean the data according to "DocType" an
 
 Finally, after some network analysis, we merge the data sets into "newdataCombined.csv" for downstream gender detection.
 
-![Open Science](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/figures/openScience.png)
+![Open Science](https://github.com/everyxs/openScience/blob/master/code-data/figures/openScience.png)
 
-![Reproducibility](https://github.com/iuni-cadre/ReproducibilityDemo/blob/master/code-data/figures/reproducibility.png)
+![Reproducibility](https://github.com/everyxs/openScience/blob/master/code-data/figures/reproducibility.png)
